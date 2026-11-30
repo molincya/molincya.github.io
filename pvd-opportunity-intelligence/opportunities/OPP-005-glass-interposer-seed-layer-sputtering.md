@@ -9,7 +9,7 @@ type: opportunity
 
 - **评级：** B｜技术机会
 - **首次入库：** 2026-11-23
-- **最近更新：** 2026-11-23
+- **最近更新：** 2026-11-30
 - **状态：** 技术验证
 - **机会类型：** 平面薄膜沉积工艺与设备潜在机会；加工服务需求尚无直接证据
 - **目标行业：** 先进半导体封装、Chiplet、玻璃中介层与玻璃核心基板
@@ -100,3 +100,33 @@ PVD不占优的边界包括：若项目核心瓶颈转向高深宽比TGV侧壁�
 ## 10. 更新记录
 
 - **2026-11-23｜首次建档：** 依据JX金属2026-11-11官方公告建立。评级B，原因是已有明确项目工艺应用和种子层形成结果，但缺少量产参数、客户采购和设备投资证据。
+
+
+## 11. 2026-11-30更新：玻璃基板工业化项目进入设备订单阶段，但PVD范围未确认
+
+**【新增来源事实】**
+
+- SCHMID Group于2026-11-09宣布，已获得一家美国玻璃先进封装企业的订单，为其南亚新建玻璃芯基板工厂供应关键湿制程设备。客户未披露；工厂满产设计约70,000片玻璃面板/年，产品包括玻璃芯基板、玻璃中介层及先进3D异构集成模块。
+- SCHMID公告明确该订单是关键湿制程设备，不是PVD设备采购。公告同时说明其先进封装设备组合覆盖面板级湿制程、电镀和真空金属化，但没有披露该工厂已采购PVD真空金属化系统。
+- JX Advanced Metals于2026-11-11公告：其半导体溅射靶材已用于台湾ITRI主导的Hi-CHIP项目，在玻璃中介层微细线路形成中制备出良好种子层；同一公告明确TGV填充使用的是集团公司导电膏，而不是PVD沉积。
+
+**【分析判断】**
+
+这项新工厂订单强化了玻璃基板/玻璃中介层从研发和试产走向工业规模制造的产业背景，增加了大面积平面线路金属化工艺的后续设备验证价值。但湿制程设备订单不能转写成PVD订单，SCHMID拥有真空金属化产品也不能证明客户已经选择该路线。OPP-005仍只覆盖玻璃中介层平面细线路种子层，不扩展到TGV通孔侧壁/内壁金属化。
+
+**【待验证假设】**
+
+后续若面板级玻璃中介层进入试产，可能需要更大面积的溅射均匀性、玻璃附着、连续种子层和电镀兼容性验证；但面板尺寸、膜系、沉积设备供应商、PVD采购金额和量产节拍均未披露。
+
+**本次结论：** 评级保持B｜技术机会，状态保持技术验证。新增的是工业化背景证据，不是PVD采购或外包加工订单证据。
+
+**新增证据链：**
+
+3. **SCHMID Group，《SCHMID Group Secures Key Wet-Process Equipment Order for South Asia’s First Glass Core Substrate Manufacturing Facility》**，2026-11-09。支持南亚玻璃基板工厂项目、约70,000片玻璃面板/年设计能力及本次订单属于湿制程设备的事实。  
+   https://schmid-group.com/schmid-group-secures-key-wet-process-equipment-order-for-south-asias-first-glass-core-substrate-manufacturing-facility/
+4. **JX Advanced Metals Corporation，《JX Advanced Metals Group Materials Utilized in Collaborative Glass Substrate Process Development for Advanced Packaging in Taiwan》**，2026-11-11。支持溅射靶材用于玻璃中介层平面微细线路种子层，以及TGV填充使用导电膏的工序区分。  
+   https://www.jx-nmm.com/english/newsrelease/fy2026/20261111_02.html
+
+## 12. 更新记录
+
+- **2026-11-30｜工业化背景补充：** 新增SCHMID南亚玻璃基板工厂湿制程设备订单和JX金属平面种子层项目证据。评级B、状态技术验证均不变；未将湿制程设备订单误判为PVD订单。
