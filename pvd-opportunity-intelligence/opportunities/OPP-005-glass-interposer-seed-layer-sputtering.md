@@ -125,7 +125,7 @@ PVD不占优的边界包括：若项目核心瓶颈转向高深宽比TGV侧壁�
 3. **SCHMID Group，《SCHMID Group Secures Key Wet-Process Equipment Order for South Asia’s First Glass Core Substrate Manufacturing Facility》**，2026-11-09。支持南亚玻璃基板工厂项目、约70,000片玻璃面板/年设计能力及本次订单属于湿制程设备的事实。  
    https://schmid-group.com/schmid-group-secures-key-wet-process-equipment-order-for-south-asias-first-glass-core-substrate-manufacturing-facility/
 4. **JX Advanced Metals Corporation，《JX Advanced Metals Group Materials Utilized in Collaborative Glass Substrate Process Development for Advanced Packaging in Taiwan》**，2026-11-11。支持溅射靶材用于玻璃中介层平面微细线路种子层，以及TGV填充使用导电膏的工序区分。  
-   https://www.jx-nmm.com/english/newsrelease/fy2026/20261111_02.html
+   https://www.jx-nmm.com/newsrelease/2026/20261111_01.html
 
 ## 12. 更新记录
 
