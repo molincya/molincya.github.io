@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">并列双缸摩托车发动机关键部件结构示意</title><desc id="d">发动机总成爆炸关系示意，展示气门机构、气缸盖、活塞、活塞环、活塞销、连杆、曲轴、离合器和变速齿轮组。</desc>
+<defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#d9e0dc"/><stop offset=".5" stop-color="#82969a"/><stop offset="1" stop-color="#344c56"/></linearGradient><linearGradient id="dark" x2="0" y2="1"><stop stop-color="#82989b"/><stop offset="1" stop-color="#243b45"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="1200" height="650" fill="#e7eae5"/><g opacity=".22" stroke="#8a9b94" stroke-width="1"><path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200"/><path d="M100 0V650M200 0V650M300 0V650M400 0V650M500 0V650M600 0V650M700 0V650M800 0V650M900 0V650M1000 0V650M1100 0V650"/></g>
+<ellipse cx="610" cy="545" rx="390" ry="34" fill="#6b7c78" opacity=".18" filter="url(#shadow)"/>
+<!-- exhaust / camshaft assembly -->
+<g transform="translate(0 -4)" stroke="#314750" stroke-width="3" stroke-linejoin="round">
+<path d="M360 125L485 95L540 115L415 148Z" fill="url(#metal)"/><path d="M415 148L540 115L540 143L415 177Z" fill="url(#dark)"/><path d="M360 125L415 148L415 177L360 151Z" fill="#526a72"/>
+<path d="M390 80L500 53L550 70L438 100Z" fill="#a9b8b4"/><path d="M438 100L550 70L550 91L438 121Z" fill="#536b72"/>
+<g fill="#d6ded9"><ellipse cx="420" cy="87" rx="17" ry="9"/><ellipse cx="460" cy="77" rx="17" ry="9"/><ellipse cx="500" cy="68" rx="17" ry="9"/></g>
+<!-- valves -->
+<g fill="url(#metal)"><path d="M350 178L363 178L371 267L340 267Z"/><path d="M394 165L407 165L415 255L384 255Z"/><path d="M455 153L468 153L476 244L445 244Z"/><path d="M500 142L513 142L521 232L490 232Z"/></g>
+<g fill="#607981"><ellipse cx="355" cy="269" rx="22" ry="8"/><ellipse cx="399" cy="257" rx="22" ry="8"/><ellipse cx="460" cy="246" rx="22" ry="8"/><ellipse cx="505" cy="234" rx="22" ry="8"/></g>
+<!-- head -->
+<path d="M560 190L745 155L850 190L850 270L665 315L560 280Z" fill="url(#metal)"/><path d="M560 190L665 220L850 190L745 155Z" fill="#d4dcd7"/><path d="M665 220L665 315L850 270L850 190Z" fill="#425c66"/><g fill="#233a44"><ellipse cx="702" cy="220" rx="36" ry="20"/><ellipse cx="795" cy="197" rx="36" ry="20"/></g>
+<!-- cylinders -->
+<path d="M600 300L690 322L690 420L600 397Z" fill="url(#dark)"/><path d="M690 322L775 302L775 400L690 420Z" fill="#9aa9a4"/><path d="M775 302L862 323L862 420L775 400Z" fill="url(#dark)"/><path d="M862 323L945 303L945 400L862 420Z" fill="#71878a"/>
+<g fill="none" stroke="#d8e1dc" stroke-width="7"><path d="M608 326L680 345M608 344L680 363M608 362L680 381M608 380L680 399"/><path d="M785 328L852 344M785 347L852 363M785 366L852 382M785 385L852 400"/></g>
+<!-- crankcase -->
+<path d="M480 430L620 390L900 420L1010 470L950 540L650 568L475 520Z" fill="url(#metal)"/><path d="M620 390L900 420L950 470L650 500Z" fill="#b7c5c0"/><path d="M650 500L950 470L950 540L650 568Z" fill="#425c66"/><path d="M480 430L650 500L650 568L475 520Z" fill="#5b737a"/>
+<ellipse cx="780" cy="480" rx="104" ry="43" fill="#253e48"/><ellipse cx="780" cy="480" rx="72" ry="27" fill="url(#metal)"/><circle cx="780" cy="480" r="14" fill="#314b54"/>
+<!-- crankshaft -->
+<path d="M270 490L365 470L460 490L550 468L630 490" fill="none" stroke="#435d66" stroke-width="19" stroke-linecap="round"/><g fill="#aebcb7" stroke="#344d56" stroke-width="4"><circle cx="365" cy="470" r="33"/><circle cx="550" cy="468" r="33"/></g><path d="M365 470L460 490L550 468" fill="none" stroke="#647d82" stroke-width="18"/>
+<!-- piston group -->
+<g fill="url(#metal)" stroke="#334c56" stroke-width="3"><path d="M170 220L250 205L290 220L290 275L210 290L170 275Z"/><path d="M170 220L210 235L290 220L250 205Z" fill="#dce4df"/><path d="M210 235L210 290L290 275L290 220Z" fill="#6e8589"/><path d="M190 197L265 182L305 196L230 212Z" fill="#aebdb7"/></g>
+<g fill="none" stroke="#2c454f" stroke-width="6"><path d="M178 233L286 213"/><path d="M180 246L288 226"/><path d="M183 259L290 239"/></g><path d="M230 290L260 390L290 405L270 300Z" fill="#859a98" stroke="#314b54" stroke-width="4"/><circle cx="260" cy="390" r="17" fill="#d0d9d4" stroke="#314b54" stroke-width="5"/>
+<!-- connecting rod and pin -->
+<path d="M260 390L365 470" stroke="#607980" stroke-width="20" stroke-linecap="round"/><path d="M260 390L365 470" stroke="#c3ceca" stroke-width="8" stroke-linecap="round"/><path d="M145 330L325 330" stroke="#71898b" stroke-width="18" stroke-linecap="round"/><circle cx="145" cy="330" r="13" fill="#d7dfdb" stroke="#314b54" stroke-width="4"/><circle cx="325" cy="330" r="13" fill="#d7dfdb" stroke="#314b54" stroke-width="4"/>
+<!-- clutch and gear -->
+<g transform="translate(1020 300)" stroke="#344e57" stroke-width="4"><circle r="82" fill="url(#metal)"/><circle r="61" fill="#425d66"/><circle r="43" fill="url(#metal)"/><circle r="19" fill="#344e57"/><g fill="none" stroke="#c6d1cb" stroke-width="7"><circle r="72" stroke-dasharray="12 8"/><circle r="52" stroke-dasharray="9 7"/></g></g>
+<g transform="translate(1015 470)" stroke="#344e57" stroke-width="4"><circle r="46" fill="#8fa29e"/><circle r="29" fill="#405b64"/><circle r="10" fill="#d2dbd6"/><path d="M0 -62V-42M0 42V62M-62 0H-42M42 0H62M-44 -44L-30 -30M30 30L44 44M44 -44L30 -30M-30 30L-44 44" stroke="#405b64" stroke-width="12"/></g>
+</g>
+<!-- labels / leaders -->
+<g fill="none" stroke="#738b7b" stroke-width="1.5" stroke-dasharray="5 5"><path d="M210 182L120 105H30"/><path d="M405 90L300 45H170"/><path d="M700 170L720 70H840"/><path d="M625 355L525 590H400"/><path d="M270 300L170 380H70"/><path d="M1010 240L1080 140H1160"/><path d="M1020 470L1090 550H1170"/></g>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" fill="#253b43"><text x="28" y="94" font-size="17" font-weight="700">活塞 / 活塞环 / 活塞销</text><text x="28" y="116" font-size="12" fill="#687a79">PISTON · RINGS · GUDGEON PIN</text><text x="165" y="33" font-size="17" font-weight="700">凸轮轴与气门机构</text><text x="165" y="53" font-size="12" fill="#687a79">CAMSHAFT · VALVE TRAIN</text><text x="845" y="65" font-size="17" font-weight="700">气缸盖 / 气门</text><text x="845" y="86" font-size="12" fill="#687a79">CYLINDER HEAD · VALVES</text><text x="285" y="615" font-size="17" font-weight="700">曲轴 / 连杆</text><text x="285" y="635" font-size="12" fill="#687a79">CRANKSHAFT · CONNECTING ROD</text><text x="25" y="400" font-size="17" font-weight="700">活塞销配合副</text><text x="25" y="420" font-size="12" fill="#687a79">PIN / BORE CONTACT</text><text x="1005" y="125" font-size="17" font-weight="700">离合器组件</text><text x="1005" y="146" font-size="12" fill="#687a79">CLUTCH ASSEMBLY</text><text x="1050" y="590" font-size="17" font-weight="700">变速齿轮组</text><text x="1050" y="611" font-size="12" fill="#687a79">GEAR TRAIN</text></g>
+<text x="30" y="28" font-family="monospace" font-size="10" fill="#748780" letter-spacing="2">ENGINEERING SCHEMATIC / NOT TO SCALE</text></svg>
