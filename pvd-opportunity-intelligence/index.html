@@ -1,36 +1,73 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b24">
-<meta name="description" content="零一微见：面向工程师、采购与产业决策者的PVD产业机会、技术应用与市场情报平台。">
-<meta name="keywords" content="PVD, DLC, 真空镀膜, 涂层加工, 镀膜设备, 产业情报, 零一微见">
-<title>零一微见｜PVD产业机会与情报洞察</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171d20">
+<meta name="description" content="零一微见：开放共享PVD行业知识，持续追踪全球产业情报与应用机会。以公开知识服务行业，以真实工程实践推动PVD涂层打样与加工落地。">
+<meta name="keywords" content="PVD知识库,DLC涂层,真空镀膜,涂层应用,涂层失效分析,PVD打样,PVD产业情报,零一微见">
+<link rel="canonical" href="https://molincya.github.io/pvd-opportunity-intelligence/">
+<title>零一微见｜开放的PVD行业知识与产业洞察</title>
 <link rel="stylesheet" href="./assets/site.css">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="./"><span class="brand-mark">01</span><span><b>零一微见</b><small>ZERO-ONE MICRO INSIGHT</small></span></a><nav><a href="#intelligence">产业情报</a><a href="#applications">应用研究</a><a href="#opportunities">机会档案</a><a href="./daily/">日报归档</a><a href="./cases/">打样案例</a></nav><a class="header-cta" href="./motorcycle-pvd-coating.html">专题研究 <span>↗</span></a></header>
+<header class="site-header">
+ <a class="brand" href="./"><span class="brand-mark">01</span><span><b>零一微见</b><small>ZERO-ONE MICRO INSIGHT</small></span></a>
+ <nav aria-label="主导航"><a href="#knowledge">开放知识库</a><a href="#intelligence">产业情报</a><a href="#engineering">工程实践</a><a href="./daily/">每日洞察</a><a href="./cases/">打样案例</a></nav>
+ <a class="header-cta" href="https://pvd.naxauam.com/services/pvd-sampling">PVD打样咨询 <span>↗</span></a>
+</header>
 <main>
 <section class="hero">
- <div class="hero-copy"><div class="eyebrow"><i></i> PVD INDUSTRY · MARKET INTELLIGENCE</div>
- <h1>看见产业变化，<br><em>找到涂层机会。</em></h1>
- <p class="hero-lead">从零部件、材料与真实工况出发，追踪全球PVD产业信号。把技术变化转化为可验证的应用判断，把市场信息转化为具体机会。</p>
- <div class="hero-actions"><a class="btn-primary" href="./daily/">查看最新情报 <span>→</span></a><a class="btn-quiet" href="./motorcycle-pvd-coating.html">阅读摩托车涂层专题</a></div>
- <div class="hero-meta"><span>GLOBAL SIGNALS</span><b>·</b><span>ENGINEERING CONTEXT</span><b>·</b><span>COMMERCIAL OPPORTUNITY</span></div></div>
- <div class="hero-visual" aria-label="PVD真空镀膜腔体抽象示意图"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="chamber"><div class="chamber-top"></div><div class="chamber-core"><span></span><span></span><span></span></div><div class="chamber-base"></div></div><div class="visual-label label-top">VACUUM DEPOSITION <small>PROCESS · MATERIAL · PART</small></div><div class="visual-label label-bottom">MICRON SCALE <small>INDUSTRIAL IMPACT</small></div><div class="visual-cross">+</div></div>
+ <div class="hero-inner">
+  <div class="eyebrow"><i></i> OPEN PVD KNOWLEDGE · INDUSTRY INTELLIGENCE</div>
+  <p class="hero-kicker">面向整个PVD行业的开放知识与产业观察</p>
+  <h1>让专业知识<br><em>成为行业共同财富。</em></h1>
+  <p class="hero-lead">分享PVD涂层原理、性能数据、工艺方法与应用边界；追踪产业变化，记录真实工程验证。知识开放共享，经验持续积累，让更多从业者少走弯路。</p>
+  <form class="search-panel" action="https://pvd.naxauam.com/search" method="get">
+   <label for="site-search">搜索PVD知识、涂层材料、零部件工况或失效问题</label>
+   <div class="search-row"><input id="site-search" type="search" name="q" placeholder="例如：DLC涂层适合什么工况？镜面模具PVD有什么要求？" required><button type="submit" aria-label="搜索">搜索 <span>→</span></button></div>
+   <div class="search-meta"><span>直接检索工程知识与应用资料</span><span class="search-shortcuts"><a href="https://pvd.naxauam.com/search?q=DLC">DLC</a><a href="https://pvd.naxauam.com/search?q=涂层失效">涂层失效</a><a href="https://pvd.naxauam.com/search?q=涂层性能测试">性能测试</a><a href="https://pvd.naxauam.com/search?q=PVD工艺">PVD工艺</a></span></div>
+  </form>
+  <div class="hero-actions"><a class="btn-primary" href="https://pvd.naxauam.com/services/pvd-sampling">提交PVD打样需求 <span>↗</span></a><a class="btn-quiet" href="#knowledge">先从开放知识库开始 ↓</a></div>
+  <div class="hero-meta"><span>OPEN KNOWLEDGE</span><b>·</b><span>ENGINEERING EVIDENCE</span><b>·</b><span>INDUSTRY INSIGHT</span></div>
+ </div>
+ <div class="hero-visual" aria-label="工业真空镀膜设备结构视觉"><div class="visual-grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="chamber"><div class="chamber-top"></div><div class="chamber-core"><span></span><span></span><span></span></div><div class="chamber-base"></div></div><div class="visual-label label-top">VACUUM COATING <small>PROCESS · MATERIAL · APPLICATION</small></div><div class="visual-label label-bottom">OPEN KNOWLEDGE / 01</div><div class="visual-cross">+</div></div>
 </section>
-<section class="ticker"><span>持续观察</span><b>薄膜技术</b><i>／</i><b>零部件应用</b><i>／</i><b>设备投资</b><i>／</i><b>供应链变化</b><i>／</i><b>真实打样</b><i>／</i><b>工艺边界</b></section>
-<section class="section" id="intelligence"><div class="section-head"><div><div class="eyebrow">01 / INTELLIGENCE</div><h2>产业情报，不止于新闻。</h2></div><p>关注有明确来源、有产业指向、能继续追踪的信号。区分事实、判断与待验证信息。</p></div>
-<div class="feature-grid"><a class="feature-card feature-dark" href="./daily/"><div class="card-index">A / DAILY</div><div class="feature-icon">↗</div><h3>每日市场机会<br>与情报洞察</h3><p>全球企业动态、设备采购、技术进展与产业链变化。工作日更新，重要机会独立追踪。</p><span class="card-link">进入日报归档 →</span></a>
-<a class="feature-card" href="./weekly/"><div class="card-index">B / WEEKLY</div><div class="feature-icon">⌁</div><h3>周度趋势<br>与机会排序</h3><p>把分散信号放在同一产业链中比较，识别持续性、成熟度与下一步验证方向。</p><span class="card-link">查看周报 →</span></a>
-<a class="feature-card" href="./sources/"><div class="card-index">C / METHOD</div><div class="feature-icon">◎</div><h3>研究方法<br>与证据体系</h3><p>追溯企业公告、采购文件、标准、专利与论文。避免把技术研究误判为订单。</p><span class="card-link">了解研究方法 →</span></a></div></section>
-<section class="section section-line" id="applications"><div class="section-head"><div><div class="eyebrow">02 / APPLICATION ENGINEERING</div><h2>从零件出发，理解涂层。</h2></div><p>涂层不是孤立的材料参数。零件结构、接触方式、润滑状态和失效模式共同决定选型。</p></div>
-<a class="spotlight" href="./motorcycle-pvd-coating.html"><div class="spotlight-art"><div class="spotlight-ring"></div><div class="spotlight-number">02</div><div class="spotlight-caption">MOTORCYCLE<br>COMPONENTS</div><div class="spotlight-lines"></div></div><div class="spotlight-copy"><div class="eyebrow">FEATURED APPLICATION / 2026</div><h3>摩托车关键零部件<br>表面工程与PVD涂层应用</h3><p>从发动机、活塞销、活塞环、气门，到变速齿轮、前叉与减震系统。以运动关系和真实工况为线索，分析WC/C、Si-DLC、ta-C及不同DLC体系的应用边界。</p><div class="tag-row"><span>发动机摩擦副</span><span>精密传动</span><span>悬架系统</span><span>DLC体系</span></div><span class="card-link">阅读专题研究 →</span></div></a>
-<div class="mini-grid"><a href="./cases/"><span class="mini-no">03</span><b>真实打样案例</b><small>工况 · 方案 · 验证 · 迭代</small><span>→</span></a><a href="./opportunities/"><span class="mini-no">04</span><b>产业机会档案</b><small>从信号到部件、工序与项目</small><span>→</span></a></div></section>
-<section class="section section-line" id="opportunities"><div class="section-head"><div><div class="eyebrow">03 / OPPORTUNITY MAP</div><h2>让机会有证据，也有边界。</h2></div><p>设备与产线市场、涂层加工服务市场分别判断；不把科研成果、招标公告或企业宣传直接等同于商业订单。</p></div>
-<div class="principles"><div><strong>01</strong><h4>来源可追溯</h4><p>优先使用企业与机构原始公告、采购文件、标准和同行评审论文。</p></div><div><strong>02</strong><h4>应用可定位</h4><p>尽可能明确行业、零部件、基材、工序、工况与验证状态。</p></div><div><strong>03</strong><h4>判断可复核</h4><p>明确标记来源事实、工程判断和待验证假设，不夸大确定性。</p></div><div><strong>04</strong><h4>行动可执行</h4><p>给出机会方向、关键缺口和下一步核验动作，而非只做信息罗列。</p></div></div>
-<div class="archive-links"><a href="./opportunities/">浏览正式机会档案 <span>→</span></a><a href="./daily/">查看最新情报 <span>→</span></a><a href="./cases/">查看打样案例 <span>→</span></a></div></section>
-<section class="closing"><div class="eyebrow">ZERO-ONE MICRO INSIGHT</div><h2>从微米尺度，<br>看见产业变化。</h2><p>零一微见｜PVD产业机会与情报洞察</p><a href="./daily/" class="btn-primary">进入情报中心 →</a></section>
+<section class="ticker"><span>开放共享</span><b>涂层基础数据</b><i>／</i><b>工艺与标准</b><i>／</i><b>应用边界</b><i>／</i><b>失效分析</b><i>／</i><b>产业情报</b><i>／</i><b>工程验证</b></section>
+<section class="section" id="knowledge">
+ <div class="section-head"><div><div class="eyebrow">01 / OPEN KNOWLEDGE COMMONS</div><h2>知识不设壁垒，经验共同积累。</h2></div><p>知识库面向整个PVD行业开放。以可查证、可复用、可讨论为原则，分享基础知识、测试方法、标准资料与工程经验，不把公共知识变成单一企业的宣传材料。</p></div>
+ <div class="knowledge-banner"><div class="knowledge-symbol">K<span>+</span></div><div><div class="eyebrow">KNOWLEDGE FOR THE INDUSTRY</div><h3>让每一份可靠的知识，<br>都能帮助行业少走一点弯路。</h3><p>公开基础原理与通用方法；区分公开资料、实测数据和工程经验；标明适用条件与不确定性。尊重知识产权，不泄露客户机密与商业敏感参数。</p><a class="text-link" href="https://pvd.naxauam.com/knowledge/">进入PVD公共知识库 <span>→</span></a></div></div>
+ <div class="knowledge-grid">
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">01 / FUNDAMENTALS</span><h3>涂层体系与基础原理</h3><p>PVD工艺、氮化物、碳基涂层、氧化物及多层复合体系。</p><span class="card-link">浏览基础知识 →</span></a>
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">02 / DATA & TESTING</span><h3>性能数据与检测方法</h3><p>硬度、膜厚、摩擦磨损、附着力、粗糙度与结构表征。</p><span class="card-link">查看测试基准 →</span></a>
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">03 / PROCESS & STANDARD</span><h3>工艺规范与行业标准</h3><p>前处理、沉积工艺、检测标准、质量控制与过程管理。</p><span class="card-link">查阅工艺资料 →</span></a>
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">04 / APPLICATION LIMITS</span><h3>应用边界与选型依据</h3><p>不同材料、接触形式、温度、载荷与润滑状态下的适用性。</p><span class="card-link">理解应用边界 →</span></a>
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">05 / FAILURE ANALYSIS</span><h3>失效模式与诊断</h3><p>剥落、磨损、粘着、腐蚀、烧伤等问题的分析路径。</p><span class="card-link">学习失效分析 →</span></a>
+  <a class="knowledge-card" href="https://pvd.naxauam.com/knowledge/"><span class="card-index">06 / INDUSTRY REFERENCE</span><h3>行业资料与公共资源</h3><p>企业、设备、展会、论文平台、标准组织与技术资料索引。</p><span class="card-link">查找行业资源 →</span></a>
+ </div>
+ <div class="commons-note"><strong>开放原则</strong><span>尽可能公开通用知识与可复用方法；对数据标注来源、测试条件和适用边界；对尚未验证的判断保持诚实；对客户项目与商业机密严格保密。</span></div>
+</section>
+<section class="section section-line" id="intelligence">
+ <div class="section-head"><div><div class="eyebrow">02 / INDUSTRY INTELLIGENCE</div><h2>看见产业变化，识别真实机会。</h2></div><p>零一微见持续观察全球PVD产业链、下游应用需求、技术进展、企业动态与设备投资。情报不是新闻堆积，而是带着工程问题去理解市场。</p></div>
+ <div class="feature-grid">
+  <a class="feature-card feature-dark" href="./daily/"><div class="card-index">A / DAILY INTELLIGENCE</div><div class="feature-icon">↗</div><h3>每日市场机会<br>与情报洞察</h3><p>全球企业动态、设备采购、技术进展与产业链变化。工作日更新，重要机会独立追踪。</p><span class="card-link">进入每日情报 →</span></a>
+  <a class="feature-card" href="./weekly/"><div class="card-index">B / WEEKLY REVIEW</div><div class="feature-icon">⌁</div><h3>周度趋势<br>与机会排序</h3><p>将分散信号放入产业链中比较，识别趋势持续性、技术成熟度与验证方向。</p><span class="card-link">查看周度观察 →</span></a>
+  <a class="feature-card" href="./opportunities/"><div class="card-index">C / OPPORTUNITY MAP</div><div class="feature-icon">◎</div><h3>重点赛道<br>与机会档案</h3><p>围绕具体行业、零部件、材料、表面处理工艺和可验证工况建立机会档案。</p><span class="card-link">浏览机会档案 →</span></a>
+ </div>
+</section>
+<section class="section section-line" id="engineering">
+ <div class="section-head"><div><div class="eyebrow">03 / ENGINEERING PRACTICE</div><h2>从真实问题出发，用验证说话。</h2></div><p>涂层不是孤立的材料参数。零件结构、基材状态、接触方式、润滑条件、前处理与沉积工艺，共同决定最终结果。</p></div>
+ <a class="spotlight" href="./motorcycle-pvd-coating.html"><div class="spotlight-art"><div class="spotlight-ring"></div><div class="spotlight-number">02</div><div class="spotlight-caption">MOTORCYCLE<br>COMPONENTS</div><div class="spotlight-lines"></div></div><div class="spotlight-copy"><div class="eyebrow">FEATURED APPLICATION / 2026</div><h3>摩托车关键零部件<br>表面工程与PVD涂层应用</h3><p>从发动机、活塞、活塞销、活塞环、气门，到变速齿轮、前叉与减震系统。以运动关系和真实工况为线索，分析WC/C、含硅DLC、ta-C及不同DLC体系的应用边界。</p><div class="tag-row"><span>发动机摩擦副</span><span>精密传动</span><span>悬架系统</span><span>DLC体系</span></div><span class="card-link">阅读专题研究 →</span></div></a>
+ <div class="mini-grid"><a href="./cases/"><span class="mini-no">01</span><b>真实打样案例</b><small>问题 · 分析 · 方案 · 验证 · 迭代</small><span>→</span></a><a href="https://pvd.naxauam.com/"><span class="mini-no">02</span><b>PVD工程实践</b><small>前处理 · 上挂 · 沉积 · 检测 · 交付</small><span>→</span></a></div>
+</section>
+<section class="section section-line" id="method">
+ <div class="section-head"><div><div class="eyebrow">04 / TRUST & METHOD</div><h2>开放知识，严谨证据，真实交付。</h2></div><p>研究内容与商业服务保持边界：公共知识尽可能开放；具体项目方案根据工件、工况和验证结果确定。</p></div>
+ <div class="principles"><div><strong>01</strong><h4>知识共享</h4><p>面向行业公开通用原理、方法与可复用经验。</p></div><div><strong>02</strong><h4>证据透明</h4><p>区分文献数据、公开资料、实测结果与工程判断。</p></div><div><strong>03</strong><h4>尊重边界</h4><p>不夸大性能，不泄露客户资料，不把推测写成事实。</p></div><div><strong>04</strong><h4>工程验证</h4><p>把技术判断放回零件和工况，通过打样验证方案。</p></div></div>
+</section>
+<section class="conversion">
+ <div><div class="eyebrow">PVD COATING · SAMPLING · APPLICATION</div><h2>知识开放共享。<br>项目交给工程验证。</h2><p>如果你有刀具、模具或精密零部件需要PVD / DLC涂层，欢迎带着工件材料、使用工况和当前问题沟通。先分析是否适合，再讨论打样方案。</p></div>
+ <div class="conversion-actions"><a class="btn-primary" href="https://pvd.naxauam.com/services/pvd-sampling">咨询PVD打样 <span>↗</span></a><a class="btn-outline" href="https://pvd.naxauam.com/">访问纳狮刘军工程工作室</a></div>
+</section>
 </main>
-<footer class="site-footer"><div class="brand"><span class="brand-mark">01</span><span><b>零一微见</b><small>ZERO-ONE MICRO INSIGHT</small></span></div><p>以工程应用为尺度，以产业证据为依据。</p><div class="footer-bottom"><span>© 2026 零一微见</span><span>编辑人：刘军</span><a href="./sources/">研究方法与证据</a></div></footer>
+<footer class="site-footer"><div class="brand"><span class="brand-mark">01</span><span><b>零一微见</b><small>ZERO-ONE MICRO INSIGHT</small></span></div><p>开放PVD行业知识，记录产业变化，推动工程应用。</p><div class="footer-bottom"><span>© 2026 零一微见</span><span>编辑人：刘军</span><a href="./sources/">研究方法与证据</a><a href="https://pvd.naxauam.com/">纳狮刘军 PVD工程工作室</a></div></footer>
 </body></html>
